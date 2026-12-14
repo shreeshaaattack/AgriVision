@@ -1,0 +1,6 @@
+{
+  "name": "AgriVision - Smart Farming Platform",
+  "description": "Intelligent agricultural technology platform delivering AI farming assistance, real-time weather forecasts, soil-based crop recommendations, disease diagnosis, market insights, and modern agritech tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
